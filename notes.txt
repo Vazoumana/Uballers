@@ -1,0 +1,27 @@
+# Test Technique Uballers - Page d'inscription MVC
+
+Ce projet est une reproduction de la page d'inscription "Facebook style" adapté pour Uballers, réalisé en **PHP Vanilla** avec une architecture **MVC**.
+
+## ⏱️ Temps passé (Estimatif)
+- **HTML / CSS :** 1h30
+- **PHP (Logique MVC) :** 1h00
+- **SQL :** 10 min
+- **JavaScript :** 15 min
+- **Total :** ~2h45
+
+##  Installation et Lancement
+
+### 1. Base de données
+1. Créez une base de données nommée `uballers` sur votre serveur MySQL local.
+2. Exécutez le script SQL suivant pour créer la table :
+
+```sql
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    firstname VARCHAR(50),
+    lastname VARCHAR(50),
+    email VARCHAR(100),
+    password VARCHAR(255),
+    gender VARCHAR(10),
+    birthdate DATE
+);
